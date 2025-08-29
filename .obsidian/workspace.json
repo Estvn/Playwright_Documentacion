@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "a94fde2a66e25110",
+    "type": "split",
+    "children": [
+      {
+        "id": "16ff6912b5cd398a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a4190e01b115283b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DOCUMENTACION/10_API_TESTING.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "10_API_TESTING"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "79353ca1cdb9c949",
+    "type": "split",
+    "children": [
+      {
+        "id": "931ff5fb7e9fcab7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "02430f07b7993d65",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3aa38d1a1f0e5619",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "4824ecf4b97f9ad0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "right": {
+    "id": "6a722b163449779f",
+    "type": "split",
+    "children": [
+      {
+        "id": "020d8a6a672d3308",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0c49d4e0f889952d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "DOCUMENTACION/7_ACTIONS.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 7_ACTIONS"
+            }
+          },
+          {
+            "id": "75d8e0c281a7e07d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "DOCUMENTACION/7_ACTIONS.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 7_ACTIONS"
+            }
+          },
+          {
+            "id": "80868e0c3424daad",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f66f1ef3e88e6988",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "DOCUMENTACION/7_ACTIONS.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 7_ACTIONS"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "a4190e01b115283b",
+  "lastOpenFiles": [
+    "4_PROYECTO_API_TEST/test-results",
+    "4_PROYECTO_API_TEST/playwright-report/index.html",
+    "4_PROYECTO_API_TEST/playwright-report",
+    "4_PROYECTO_API_TEST/tests/requests.spec.ts",
+    "4_PROYECTO_API_TEST/node_modules/@types/node/stream/web.d.ts",
+    "4_PROYECTO_API_TEST/node_modules/@types/node/stream/promises.d.ts",
+    "4_PROYECTO_API_TEST/node_modules/@types/node/stream/consumers.d.ts",
+    "4_PROYECTO_API_TEST/node_modules/@types/node/stream",
+    "4_PROYECTO_API_TEST/node_modules/@types/node/readline/promises.d.ts",
+    "4_PROYECTO_API_TEST/node_modules/@types/node/readline",
+    "4_PROYECTO_API_TEST/node_modules/@types/node/assert/strict.d.ts",
+    "4_PROYECTO_API_TEST/node_modules/@types/node/README.md",
+    "4_PROYECTO_API_TEST/node_modules/playwright-core/lib/vite/traceViewer/playwright-logo.svg",
+    "4_PROYECTO_API_TEST/node_modules/playwright-core/lib/vite/recorder/playwright-logo.svg",
+    "4_PROYECTO_API_TEST/node_modules/playwright-core/lib/server/chromium/appIcon.png",
+    "DOCUMENTACION/9_PRACTICA_GENERAL.md",
+    "DOCUMENTACION/10_API_TESTING.md",
+    "3_PROYECTO_OOP/node_modules/playwright-core/lib/vite/traceViewer/playwright-logo.svg",
+    "3_PROYECTO_OOP/node_modules/playwright-core/lib/vite/recorder/playwright-logo.svg",
+    "3_PROYECTO_OOP/node_modules/playwright-core/lib/server/chromium/appIcon.png",
+    "3_PROYECTO_OOP/node_modules/@types/node/README.md",
+    "3_PROYECTO_OOP/node_modules/@playwright/test/README.md",
+    "3_PROYECTO_OOP/node_modules/undici-types/README.md",
+    "3_PROYECTO_OOP/node_modules/playwright-core/README.md",
+    "3_PROYECTO_OOP/node_modules/playwright/README.md",
+    "2_PROYECTO_XPATH/node_modules/playwright-core/lib/vite/traceViewer/playwright-logo.svg",
+    "2_PROYECTO_XPATH/node_modules/playwright-core/lib/vite/recorder/playwright-logo.svg",
+    "2_PROYECTO_XPATH/node_modules/playwright-core/lib/server/chromium/appIcon.png",
+    "2_PROYECTO_XPATH/node_modules/@types/node/README.md",
+    "2_PROYECTO_XPATH/node_modules/@playwright/test/README.md",
+    "2_PROYECTO_XPATH/node_modules/playwright/README.md",
+    "2_PROYECTO_XPATH/node_modules/undici-types/README.md",
+    "2_PROYECTO_XPATH/node_modules/playwright-core/README.md",
+    "1_PROYECTO_SIMPLE/node_modules/playwright-core/lib/vite/traceViewer/playwright-logo.svg",
+    "1_PROYECTO_SIMPLE/node_modules/@types/node/README.md",
+    "1_PROYECTO_SIMPLE/node_modules/@playwright/test/README.md",
+    "1_PROYECTO_SIMPLE/node_modules/undici-types/README.md",
+    "1_PROYECTO_SIMPLE/node_modules/playwright-core/README.md",
+    "1_PROYECTO_SIMPLE/node_modules/playwright/README.md",
+    "3_PROYECTO_PLAYWRIGHT/test-results/blazeDemo-test-chromium/error-context.md",
+    "3_PROYECTO_PLAYWRIGHT/playwright-report/data/933ec92d17dcfebc3a5a17de9ee9f56b656ceb5a.md",
+    "3_PROYECTO_PLAYWRIGHT/playwright-report/data/6c20d0dd62d24b4c6fe97f7188ec275d59fd0678.md",
+    "3_PROYECTO_PLAYWRIGHT/playwright-report/data/f090aad981cabd7271a1812c488a4305f1e178dc.md",
+    "3_PROYECTO_PLAYWRIGHT/playwright-report/data/897616dbaf24c3a9e4324022d2345df22f2143fc.md",
+    "3_PROYECTO_PLAYWRIGHT/test-results/blazeDemo-Reserva-de-vuelo-refactorizado-chromium/error-context.md",
+    "3_PROYECTO_PLAYWRIGHT/playwright-report/data/4d4041625fedc634231f4005ea5eb6933832c20a.md"
+  ]
+}
